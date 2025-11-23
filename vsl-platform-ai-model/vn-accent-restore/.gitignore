@@ -1,0 +1,52 @@
+# Local environment
+.venv/
+venv/
+env/
+ENV/
+
+# Data (raw data should not be committed)
+data/raw/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Models (large files, should use Git LFS if needed)
+# Uncomment if you want to ignore models
+# models/*.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary files
+*.tmp
+*.log
+
+# # Bỏ qua các file model đã train
+# *.pkl
+# *.pth
+
+# # Bỏ qua môi trường ảo và cache
+# .venv/
+# venv/
+# __pycache__/
